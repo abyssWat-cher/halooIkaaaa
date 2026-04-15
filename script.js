@@ -154,6 +154,26 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const grid = document.getElementById('polaroid-grid');
 
+    function getCatSVG(furColor) {
+        const strokeColor = furColor === '#000000' ? '#555' : '#222';
+        return `
+        <svg viewBox="0 0 100 120" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 15 60 L 10 25 Q 10 15 20 20 L 45 40 Z" fill="${furColor}" stroke="${strokeColor}" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M 85 60 L 90 25 Q 90 15 80 20 L 55 40 Z" fill="${furColor}" stroke="${strokeColor}" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M 15 100 C 15 30, 85 30, 85 100 Z" fill="${furColor}" stroke="${strokeColor}" stroke-width="4"/>
+            <path d="M 24 50 L 15 30 Q 13 25 19 28 L 36 43 Z" fill="#FFB6C1" />
+            <path d="M 76 50 L 85 30 Q 87 25 81 28 L 64 43 Z" fill="#FFB6C1" />
+            <circle cx="35" cy="65" r="6" fill="#fff"/>
+            <circle cx="65" cy="65" r="6" fill="#fff"/>
+            <circle cx="35" cy="65" r="2" fill="#000"/>
+            <circle cx="65" cy="65" r="2" fill="#000"/>
+            <polygon points="46,75 54,75 50,80" fill="#FFB6C1"/>
+            <path d="M 40 78 Q 45 85 50 80 Q 55 85 60 78" fill="none" stroke="${strokeColor}" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="28" cy="100" r="14" fill="${furColor}" stroke="${strokeColor}" stroke-width="4"/>
+            <circle cx="72" cy="100" r="14" fill="${furColor}" stroke="${strokeColor}" stroke-width="4"/>
+        </svg>`;
+    }
+
     const photoArray = [
         "assets/pictures/tianii (1).jpg",
         "assets/pictures/tianii (1).png",
@@ -196,7 +216,14 @@ document.addEventListener('DOMContentLoaded', () => {
         let c3 = shuffled[2];
         let c4 = shuffled[3];
 
+        const catColors = ['#ffffff', '#000000', '#FFA500', '#D3D3D3', '#F5DEB3', '#8B4513', '#FFD700', '#FFE4C4', '#A9A9A9'];
+        const randomCatColor = catColors[Math.floor(Math.random() * catColors.length)];
+        const catSVG = getCatSVG(randomCatColor);
+
         item.innerHTML = `
+            <div class="polaroid-cat">
+                ${catSVG}
+            </div>
             <img src="${c1}" class="polaroid-corner top-left" alt="">
             <img src="${c2}" class="polaroid-corner top-right" alt="">
             <img src="${c3}" class="polaroid-corner bottom-left" alt="">

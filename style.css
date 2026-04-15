@@ -622,3 +622,49 @@ body {
     width: 20px;
     height: 20px;
 }
+
+/* Cat Illustrations */
+.fixed-corner-cat {
+    position: fixed;
+    width: clamp(40px, 12vw, 70px);
+    height: clamp(40px, 12vw, 70px);
+    z-index: 100;
+    pointer-events: none;
+    filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.2));
+}
+
+.fixed-corner-cat.bottom-left {
+    bottom: 20px;
+    left: 20px;
+    transform: rotate(10deg);
+}
+
+.fixed-corner-cat.bottom-right {
+    bottom: 20px;
+    right: 20px;
+    transform: scaleX(-1) rotate(10deg);
+}
+
+.peeking-cat-header {
+    position: absolute;
+    top: -65px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 65px;
+    height: 78px;
+    z-index: 15;
+    pointer-events: none;
+    filter: drop-shadow(0 -3px 5px rgba(0,0,0,0.1));
+}
+
+.polaroid-cat {
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 45px;
+    height: 54px;
+    z-index: 15;
+    pointer-events: none;
+    filter: drop-shadow(0 -3px 5px rgba(0,0,0,0.1));
+}
