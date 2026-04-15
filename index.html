@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Happy Birthday Riska</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Parisienne&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient Gradient Background -->
+    <div class="ambient-bg"></div>
+
+    <!-- Intro Screen -->
+    <div id="intro-screen" class="screen">
+        <!-- Corner Flowers -->
+        <img src="https://api.iconify.design/twemoji/hibiscus.svg" class="corner-flower top-left" alt="">
+        <img src="https://api.iconify.design/twemoji/cherry-blossom.svg" class="corner-flower top-right" alt="">
+        <img src="https://api.iconify.design/twemoji/blossom.svg" class="corner-flower bottom-left" alt="">
+        <img src="https://api.iconify.design/twemoji/rose.svg" class="corner-flower bottom-right" alt="">
+
+        <div class="intro-content">
+            <div class="text-lotus-border">
+                <img src="https://api.iconify.design/twemoji/lotus.svg" class="header-lotus left" alt="">
+                <h1 class="intro-title">for stunning woman who always cheerful</h1>
+                <img src="https://api.iconify.design/twemoji/lotus.svg" class="header-lotus right" alt="">
+            </div>
+            
+            <div class="pull-mechanism" id="pull-mechanism">
+                <div class="rope"></div>
+                <!-- Aesthetic Asiatic Lily -->
+                <div class="flower-handle" id="flower-handle">
+                    <div class="flower-icon">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Simplified Aesthetic Asiatic Lily -->
+                            <path d="M50 80 C 40 50, 10 40, 20 20 C 40 30, 50 50, 50 80" fill="#FFC0CB" stroke="#FF69B4" stroke-width="1"/>
+                            <path d="M50 80 C 60 50, 90 40, 80 20 C 60 30, 50 50, 50 80" fill="#FFB6C1" stroke="#FF69B4" stroke-width="1"/>
+                            <path d="M50 80 C 30 60, 20 10, 50 10 C 80 10, 70 60, 50 80" fill="#FF69B4" stroke="#FF1493" stroke-width="1"/>
+                            <circle cx="50" cy="55" r="5" fill="#FFF"/>
+                            <!-- Stamens -->
+                            <line x1="50" y1="55" x2="35" y2="40" stroke="#fff" stroke-width="1.5"/>
+                            <circle cx="35" cy="40" r="2.5" fill="#FFA500"/>
+                            <line x1="50" y1="55" x2="65" y2="40" stroke="#fff" stroke-width="1.5"/>
+                            <circle cx="65" cy="40" r="2.5" fill="#FFA500"/>
+                            <line x1="50" y1="55" x2="50" y2="30" stroke="#fff" stroke-width="1.5"/>
+                            <circle cx="50" cy="30" r="2.5" fill="#FFA500"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="pull-hint">
+                    <i class="fas fa-chevron-down arrow-bounce"></i>
+                    <span>(pull it down)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content Screen -->
+    <div id="main-content" class="screen hidden">
+        <!-- Corner Flowers -->
+        <img src="https://api.iconify.design/noto/rose.svg" class="corner-flower top-left" alt="">
+        <img src="https://api.iconify.design/noto/hibiscus.svg" class="corner-flower top-right" alt="">
+        <img src="https://api.iconify.design/twemoji/tulip.svg" class="corner-flower bottom-left" alt="">
+        <img src="https://api.iconify.design/twemoji/sunflower.svg" class="corner-flower bottom-right" alt="">
+
+        <div class="container" style="text-align: center;">
+            <div class="main-title-wrapper">
+                <img src="https://api.iconify.design/twemoji/hibiscus.svg" class="title-flower tl" alt="">
+                <img src="https://api.iconify.design/twemoji/cherry-blossom.svg" class="title-flower tr" alt="">
+                <img src="https://api.iconify.design/twemoji/blossom.svg" class="title-flower bl" alt="">
+                <img src="https://api.iconify.design/twemoji/rose.svg" class="title-flower br" alt="">
+                <h2 class="main-title">Happy Birthday<br><span>Riska Tristiani Putri</span></h2>
+            </div>
+            
+            <div class="polaroid-grid" id="polaroid-grid">
+                <!-- Javascript will inject 20 polaroids here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Audio Player -->
+    <div class="audio-player glass" id="audio-player">
+        <img src="https://api.iconify.design/twemoji/lotus.svg" class="player-lotus lotus-left" alt="">
+        <img src="https://api.iconify.design/twemoji/lotus.svg" class="player-lotus lotus-right" alt="">
+        <div class="song-info">
+            <div class="disk-cover">
+                <i class="fas fa-music"></i>
+            </div>
+            <div class="marquee">
+                <p>Happy Birthday to You - Pamungkas</p>
+            </div>
+        </div>
+        <div class="controls">
+            <button id="play-pause-btn" class="play-btn">
+                <svg viewBox="0 0 24 24" class="play-icon"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+                <svg viewBox="0 0 24 24" class="pause-icon" style="display:none;"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" fill="currentColor"/></svg>
+            </button>
+        </div>
+        <!-- Replace src with actual local path when available -->
+        <audio id="bg-audio" loop src=""></audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
